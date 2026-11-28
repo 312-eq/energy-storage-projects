@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 数据与轨迹（体积大，不进仓库）
+*.traj
+*.npy
+*.xyz
+*.h5
+data/*.cif.bak
+runs/
+*.model
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 临时输出
+*.log
+*.tmp
