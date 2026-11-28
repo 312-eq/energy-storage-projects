@@ -6,6 +6,7 @@
 
 - 300 K 单点：D ≈ 10⁻¹¹ m²/s 量级，MSD 先弹道后线性，扩散段拟合 R² 0.95–0.995，逐项验收通过
 - 拟合窗口、log-log 斜率、电导率换算明细见 `result_300K.json`（从 `runs/300K/result.json` 拷过来）
+- `result_example.json`：`run_md.py` 的输出格式示例（数值来自合成轨迹，只说明字段含义）
 
 ## 待补
 

@@ -1,0 +1,36 @@
+{
+  "_comment": "run_md.py 输出格式示例。数值是合成轨迹的结果（已知 D=1e-11 m²/s），仅用于说明字段含义，不要当成本课题实验数据。",
+  "temperature_k": 300.0,
+  "n_atoms": 256,
+  "n_mobile": 96,
+  "frame_dt_ps": 0.01,
+  "fit_window_frames": [301, 1500],
+  "msd_fit": {
+    "d_m2s": 1.146e-11,
+    "d_ang2ps": 0.001146,
+    "r2": 0.9999,
+    "intercept_ang2": -0.00012,
+    "n_points": 1200
+  },
+  "loglog_slope": {
+    "ballistic": 1.94,
+    "diffusive": 1.07
+  },
+  "conductivity": {
+    "sigma_s_per_m": 0.0,
+    "sigma_s_per_cm": 0.0,
+    "sigma_ms_per_cm": 0.0,
+    "n_density_m3": 0.0,
+    "z": 1,
+    "temperature_k": 300.0
+  },
+  "acceptance": {
+    "passed": true,
+    "items": [
+      {"criterion": "D 落在 1e-11 量级", "passed": true, "value": "1.146e-11"},
+      {"criterion": "R² 在 0.95–0.99", "passed": true, "value": "0.9999"},
+      {"criterion": "弹道段斜率≈2", "passed": true, "value": "1.94"},
+      {"criterion": "扩散段斜率≈1", "passed": true, "value": "1.07"}
+    ]
+  }
+}

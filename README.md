@@ -19,6 +19,10 @@ cd 01-na-ion-md && python tests/test_physics.py
 
 # 02 的完整流程演示（合成数据）
 cd 02-pv-forecast && pip install -r requirements.txt && python src/demo_synthetic.py
+
+# 装了 make 的话，仓库根目录两条命令搞定
+make test    # = 上一条 01 的自检
+make demo    # = 上一条 02 的演示
 ```
 
 ## 关于数字的说明（重要）
