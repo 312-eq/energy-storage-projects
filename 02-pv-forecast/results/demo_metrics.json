@@ -1,0 +1,85 @@
+{
+  "note": "合成数据演示，数字不代表真实项目成绩",
+  "forecast": {
+    "model": "RandomForestRegressor(n_estimators=300, max_depth=14)",
+    "r2": 0.9797787680262394,
+    "mae": 0.012590271579713142,
+    "rmse": 0.024921861045001104,
+    "baseline_std": 0.17525752108175582,
+    "n_test": 3500
+  },
+  "storage": {
+    "target": "24h rolling mean of actual PV",
+    "efficiency": 0.92,
+    "power_limit_kw_per_kwp": 1.0,
+    "knee_capacity_kwh_per_kwp": 2.5,
+    "std_reduction_at_knee": 0.7437742218427819,
+    "curve": [
+      {
+        "capacity_kwh_per_kwp": 0.0,
+        "std": 0.17525752108175582,
+        "reduction_vs_no_storage": 0.0
+      },
+      {
+        "capacity_kwh_per_kwp": 0.25,
+        "std": 0.16485115770418507,
+        "reduction_vs_no_storage": 0.059377556599789494
+      },
+      {
+        "capacity_kwh_per_kwp": 0.5,
+        "std": 0.1509650827711615,
+        "reduction_vs_no_storage": 0.13860996184729868
+      },
+      {
+        "capacity_kwh_per_kwp": 0.75,
+        "std": 0.13493977455230263,
+        "reduction_vs_no_storage": 0.2300485952362945
+      },
+      {
+        "capacity_kwh_per_kwp": 1.0,
+        "std": 0.11662230049023026,
+        "reduction_vs_no_storage": 0.3345660729970775
+      },
+      {
+        "capacity_kwh_per_kwp": 1.25,
+        "std": 0.09701150970390515,
+        "reduction_vs_no_storage": 0.4464630727108694
+      },
+      {
+        "capacity_kwh_per_kwp": 1.5,
+        "std": 0.07797242633714477,
+        "reduction_vs_no_storage": 0.5550979732232351
+      },
+      {
+        "capacity_kwh_per_kwp": 1.75,
+        "std": 0.062247236369557084,
+        "reduction_vs_no_storage": 0.64482416511803
+      },
+      {
+        "capacity_kwh_per_kwp": 2.0,
+        "std": 0.05157274345608534,
+        "reduction_vs_no_storage": 0.7057316391458761
+      },
+      {
+        "capacity_kwh_per_kwp": 2.25,
+        "std": 0.04656342901917119,
+        "reduction_vs_no_storage": 0.7343142323835002
+      },
+      {
+        "capacity_kwh_per_kwp": 2.5,
+        "std": 0.04490549471707795,
+        "reduction_vs_no_storage": 0.7437742218427819
+      },
+      {
+        "capacity_kwh_per_kwp": 2.75,
+        "std": 0.044685346645715336,
+        "reduction_vs_no_storage": 0.7450303623496416
+      },
+      {
+        "capacity_kwh_per_kwp": 3.0,
+        "std": 0.044685346645715336,
+        "reduction_vs_no_storage": 0.7450303623496416
+      }
+    ]
+  }
+}
