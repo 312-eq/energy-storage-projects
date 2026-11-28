@@ -23,6 +23,10 @@ cd 02-pv-forecast && pip install -r requirements.txt && python src/demo_syntheti
 # 装了 make 的话，仓库根目录两条命令搞定
 make test    # = 上一条 01 的自检
 make demo    # = 上一条 02 的演示
+
+# Windows 没装 make：用仓库自带脚本（同样是这两件事）
+.\run.ps1 -Test
+.\run.ps1 -Demo
 ```
 
 ## 关于数字的说明（重要）
@@ -36,7 +40,9 @@ make demo    # = 上一条 02 的演示
 ```
 .
 ├── 01-na-ion-md/        钠离子电解质 MD：src/（msd、conductivity、run_md、plot_msd）、tests/、results/
-└── 02-pv-forecast/      光伏预测 + 储能寻优：src/、results/
+├── 02-pv-forecast/      光伏预测 + 储能寻优：src/、results/
+├── Makefile             Linux/CI 命令入口（make test / make demo）
+└── run.ps1              Windows 命令入口（.\run.ps1 -Test / -Demo）
 ```
 
 ## 联系
