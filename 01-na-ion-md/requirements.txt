@@ -1,0 +1,5 @@
+ase>=3.22
+mace-torch>=0.3.6
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
