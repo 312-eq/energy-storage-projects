@@ -1,5 +1,7 @@
 [English](README.en.md) | 简体中文
 
+[![CI](https://github.com/312-eq/energy-storage-projects/actions/workflows/ci.yml/badge.svg)](https://github.com/312-eq/energy-storage-projects/actions/workflows/ci.yml)
+
 　方向：储能与新能源系统的建模、仿真与数据分析
 
 两个可以跑起来的项目。仓库里的代码是我自己写的；`demo` 脚本用合成数据演示流程，真实实验数据与结果在各自的 `results/` 里说明。

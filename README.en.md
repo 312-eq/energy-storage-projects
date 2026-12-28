@@ -1,5 +1,7 @@
 English | [简体中文](README.md)
 
+[![CI](https://github.com/312-eq/energy-storage-projects/actions/workflows/ci.yml/badge.svg)](https://github.com/312-eq/energy-storage-projects/actions/workflows/ci.yml)
+
 **Focus:** Modeling, simulation, and data analysis for energy storage and renewable energy systems.
 
 Two runnable projects. All code in this repository is my own work. The `demo` scripts use synthetic data to demonstrate the workflow; real experimental data and results are documented in each project's `results/` folder.
