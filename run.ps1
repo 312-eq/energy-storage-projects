@@ -1,7 +1,7 @@
 # Windows helper: same as `make test` / `make demo` but without make.
 # Usage:
 #   .\run.ps1 -Test    run the numpy physics self-check (project 01)
-#   .\run.ps1 -Demo    run the synthetic PV demo (project 02)
+#   .\run.ps1 -Demo    run the 02 pipeline self-check, then the synthetic PV demo
 # Keep this file ASCII-only: Windows PowerShell 5.1 reads .ps1 as ANSI when there is no BOM.
 param(
     [switch]$Test,
@@ -23,6 +23,10 @@ if ($Test) {
 }
 
 if ($Demo) {
+    Write-Host '== 02 pipeline self-check ==' -ForegroundColor Cyan
+    python "$root\02-pv-forecast\tests\test_pipeline.py"
+    if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
     Write-Host '== 02 synthetic PV + storage demo ==' -ForegroundColor Cyan
     Push-Location "$root\02-pv-forecast"
     try {

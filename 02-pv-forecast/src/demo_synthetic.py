@@ -27,7 +27,7 @@ def make_synthetic_pv(years: int = 2, seed: int = 0) -> pd.DataFrame:
     n = 24 * 365 * years
     idx = pd.date_range("2024-01-01", periods=n, freq="h")
     hour = idx.hour.to_numpy()
-    doy = idx.dayofyear.to_numpy()
+    doy = idx.day_of_year.to_numpy()
 
     # 晴空辐照：日变化 + 季节变化
     daylight = np.clip(np.sin(np.pi * (hour - 6) / 12), 0, None)
@@ -61,7 +61,7 @@ def add_features(df: pd.DataFrame) -> pd.DataFrame:
     rng = np.random.default_rng(1)
     df = df.copy()
     df["hour"] = df["ts"].dt.hour
-    df["doy"] = df["ts"].dt.dayofyear
+    df["doy"] = df["ts"].dt.day_of_year
     df["hour_sin"] = np.sin(2 * np.pi * df["hour"] / 24)
     df["hour_cos"] = np.cos(2 * np.pi * df["hour"] / 24)
     df["doy_sin"] = np.sin(2 * np.pi * df["doy"] / 365)

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: energy-storage-projects
+authors:
+  - family-names: Pu
+    given-names: Sihai
+version: 0.1.0
+date-released: "2026-12-28"
+license: MIT
+repository-code: https://github.com/312-eq/energy-storage-projects
+abstract: >-
+  Two reproducible workflows for energy storage and renewable-energy modeling:
+  machine-learning-potential molecular dynamics of sodium-ion solid electrolytes
+  (ASE + MACE, multi-origin MSD to diffusion coefficient to ionic conductivity),
+  and PV output forecasting with residual-driven storage capacity sizing.
+keywords:
+  - energy storage
+  - molecular dynamics
+  - machine-learning potentials
+  - sodium-ion battery
+  - ionic conductivity
+  - photovoltaic forecasting
+  - storage sizing
