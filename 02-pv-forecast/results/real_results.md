@@ -16,9 +16,11 @@
 |---|---|
 | 数据来源与预处理说明（站点/年份/采样粒度/缺失处理） | 待写 |
 | 预测 vs 实测散点图 / 典型日曲线 | 待画 |
-| 容量-波动曲线（真实数据） | 待画 |
+| 容量-波动曲线（真实数据） | 待画——脚本已就绪：`python src/plot_storage_curve.py --csv results/real_curve.csv --out results/storage_curve_real.png --label "Real data"`，等数据授权确认后一键出图 |
 | 与基线模型对照（持续法、XGBoost） | 待补 |
 | 拐点阈值敏感性分析（0.2%/0.5%/1%） | 待补 |
+
+> demo 的同款曲线已经画好：`results/storage_curve_demo.png`（合成数据）。真实曲线出来后单独放一张，不要和 demo 混在一张图上。
 
 ## 注意
 

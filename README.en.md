@@ -24,7 +24,7 @@ cd 02-pv-forecast && pip install -r requirements.txt && python src/demo_syntheti
 
 # With make, two commands from the repo root
 make test    # same as the 01 self-check above
-make demo    # same as the 02 demo above
+make demo    # 02 pipeline self-check, then the demo above
 
 # Windows without make: use the bundled script (same two things)
 .\run.ps1 -Test
@@ -42,8 +42,9 @@ make demo    # same as the 02 demo above
 ```
 .
 ├── 01-na-ion-md/        Sodium-ion electrolyte MD: src/ (msd, conductivity, run_md, plot_msd), tests/, results/
-├── 02-pv-forecast/      PV forecasting + storage sizing: src/, results/
-├── Makefile             Linux/CI command entry (make test / make demo)
+├── 02-pv-forecast/      PV forecasting + storage sizing: src/, tests/, results/
+├── Makefile             Linux/CI command entry (make test / test-02 / demo)
+├── CITATION.cff         Citation metadata
 └── run.ps1              Windows command entry (.\run.ps1 -Test / -Demo)
 ```
 

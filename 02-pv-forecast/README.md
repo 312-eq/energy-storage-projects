@@ -1,3 +1,5 @@
+[English](README.en.md) | 简体中文
+
 # 光伏出力预测与储能容量协同优化
 
 先预测光伏出力，再**用预测残差去驱动储能容量寻优**，最后给出“容量加到多少之后边际收益开始变平”的拐点。统计建模大赛作品，第一作者。
@@ -30,6 +32,8 @@
 | 拐点容量 | 2.50 kWh/kWp |
 | 拐点时波动降幅 | 74.4% |
 
+![储能容量-波动曲线（合成数据 demo）](results/storage_curve_demo.png)
+
 > **这些数字偏乐观**：合成数据的生成规律太干净，随机森林又天然向条件均值回归（抹平爬坡），看着误差小但对快速云遮的响应其实不好。别拿它当成绩，它只证明流程和指标定义是对的。
 
 ### 真实数据（竞赛作品）
@@ -45,20 +49,25 @@
 ## 目录
 
 ```
-src/demo_synthetic.py   合成数据全流程：造数据 → 特征 → RF → 指标 → 储能寻优 → 拐点
-results/demo_metrics.json   demo 跑出来的指标（可复现）
-results/storage_curve.csv   demo 的容量-波动曲线
-results/real_results.md     真实竞赛结果与图表（待补全）
+src/demo_synthetic.py           合成数据全流程：造数据 → 特征 → RF → 指标 → 储能寻优 → 拐点
+src/plot_storage_curve.py       画容量-波动曲线并标出拐点
+tests/test_pipeline.py          流程自检（数据、事前特征、储能仿真、拐点判据）
+results/demo_metrics.json       demo 跑出来的指标（可复现）
+results/storage_curve.csv       demo 的容量-波动曲线
+results/storage_curve_demo.png  上面那张图
+results/real_results.md         真实竞赛结果与图表（待补全）
 ```
 
 ## 运行
 
 ```bash
 pip install -r requirements.txt
+python tests/test_pipeline.py                       # 流程自检
 python src/demo_synthetic.py --years 2 --out results
+python src/plot_storage_curve.py                   # → results/storage_curve_demo.png（需要 matplotlib）
 ```
 
-输出会打印指标并写 `results/demo_metrics.json`。
+demo 会打印指标并写 `results/demo_metrics.json`。仓库根目录的 `make demo` / `.\run.ps1 -Demo` 会先跑流程自检再跑演示。
 
 ## 局限（面试会问的）
 
